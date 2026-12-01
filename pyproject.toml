@@ -1,0 +1,9 @@
+[project]
+name = "motocare-industrial-training"
+version = "1.0.0"
+description = "Core Python service center management system with JSON persistence"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.ruff]
+line-length = 120
