@@ -33,4 +33,5 @@ def main():
     if args.demo: demonstration(app)
     elif args.seed: print('Sample data created.' if app.seed_service.seed() else 'Sample data already present.')
     else: Console(app).run()
-if __name__=='__main__': main()
+if __name__=='__main__': 
+    main()
