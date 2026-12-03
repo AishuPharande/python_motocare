@@ -13,7 +13,7 @@ motocare = App()
 @app.route("/")
 def home():
     return jsonify({
-        "message": "Welcome everyone to MotoCare Management System",
+        "message": "Welcome to MotoCare Management System",
         "status": "Running successfully"
     })
 
