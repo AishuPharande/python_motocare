@@ -1,4 +1,3 @@
-"""Run: python main.py | python main.py --demo | python main.py --seed"""
 import argparse
 from motocare.bootstrap import App
 from motocare.core.logging_setup import setup_logging
